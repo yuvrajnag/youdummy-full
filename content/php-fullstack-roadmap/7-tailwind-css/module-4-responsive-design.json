@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Responsive Design",
+    "slug": "module-4-responsive-design",
+    "roadmapTitle": "PHP Full Stack",
+    "roadmapId": "php-fullstack-roadmap",
+    "moduleTitle": "Tailwind CSS",
+    "moduleIndex": 6,
+    "topicIndex": 3,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Responsive Design"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

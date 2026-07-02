@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Lists & Tables",
+    "slug": "module-3-lists-tables",
+    "roadmapTitle": "Java Full Stack",
+    "roadmapId": "java-fullstack-roadmap",
+    "moduleTitle": "HTML5",
+    "moduleIndex": 0,
+    "topicIndex": 2,
+    "difficulty": "Beginner",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Lists & Tables"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

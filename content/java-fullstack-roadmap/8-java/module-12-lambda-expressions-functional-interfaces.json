@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Lambda Expressions & Functional Interfaces",
+    "slug": "module-12-lambda-expressions-functional-interfaces",
+    "roadmapTitle": "Java Full Stack",
+    "roadmapId": "java-fullstack-roadmap",
+    "moduleTitle": "Java",
+    "moduleIndex": 7,
+    "topicIndex": 11,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Lambda Expressions & Functional Interfaces"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

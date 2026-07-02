@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Records & Structs",
+    "slug": "module-9-records-structs",
+    "roadmapTitle": ".NET Full Stack",
+    "roadmapId": "dotnet-fullstack-roadmap",
+    "moduleTitle": "C#",
+    "moduleIndex": 7,
+    "topicIndex": 8,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Records & Structs"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Setup & Configuration",
+    "slug": "module-1-setup-configuration",
+    "roadmapTitle": ".NET Full Stack",
+    "roadmapId": "dotnet-fullstack-roadmap",
+    "moduleTitle": "Tailwind CSS",
+    "moduleIndex": 6,
+    "topicIndex": 0,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Setup & Configuration"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

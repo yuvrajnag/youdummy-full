@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Modern Layout Patterns",
+    "slug": "module-12-modern-layout-patterns",
+    "roadmapTitle": "Java Full Stack",
+    "roadmapId": "java-fullstack-roadmap",
+    "moduleTitle": "CSS3",
+    "moduleIndex": 1,
+    "topicIndex": 11,
+    "difficulty": "Beginner",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Modern Layout Patterns"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

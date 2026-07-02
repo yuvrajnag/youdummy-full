@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "State",
+    "slug": "module-3-state",
+    "roadmapTitle": "Java Full Stack",
+    "roadmapId": "java-fullstack-roadmap",
+    "moduleTitle": "React",
+    "moduleIndex": 5,
+    "topicIndex": 2,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of State"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

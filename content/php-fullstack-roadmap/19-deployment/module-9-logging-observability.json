@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Logging & Observability",
+    "slug": "module-9-logging-observability",
+    "roadmapTitle": "PHP Full Stack",
+    "roadmapId": "php-fullstack-roadmap",
+    "moduleTitle": "Deployment",
+    "moduleIndex": 18,
+    "topicIndex": 8,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Logging & Observability"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

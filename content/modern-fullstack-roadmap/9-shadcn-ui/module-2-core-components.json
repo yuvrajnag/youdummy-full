@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Core Components",
+    "slug": "module-2-core-components",
+    "roadmapTitle": "Modern Full Stack",
+    "roadmapId": "modern-fullstack-roadmap",
+    "moduleTitle": "shadcn/ui",
+    "moduleIndex": 8,
+    "topicIndex": 1,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Core Components"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

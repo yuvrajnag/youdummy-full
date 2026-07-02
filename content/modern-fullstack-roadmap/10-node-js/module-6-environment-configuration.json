@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Environment & Configuration",
+    "slug": "module-6-environment-configuration",
+    "roadmapTitle": "Modern Full Stack",
+    "roadmapId": "modern-fullstack-roadmap",
+    "moduleTitle": "Node.js",
+    "moduleIndex": 9,
+    "topicIndex": 5,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Environment & Configuration"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

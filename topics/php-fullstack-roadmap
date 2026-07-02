@@ -1,0 +1,1736 @@
+# PHP Laravel Full Stack Developer Roadmap
+
+---
+
+## 1. HTML5
+
+### Module 1: Document Fundamentals
+- DOCTYPE declaration
+- HTML document structure
+- Head vs body
+- Meta tags (charset, viewport, description)
+- `lang` attribute
+
+### Module 2: Text & Semantics
+- Headings (h1–h6)
+- Paragraphs, line breaks
+- Strong, em, span
+- Blockquote, cite
+- Semantic elements (article, section, aside, header, footer, main, nav)
+
+### Module 3: Lists & Tables
+- Ordered and unordered lists
+- Nested lists
+- Table structure (thead, tbody, tfoot, th, td)
+- `colspan` and `rowspan`
+- Accessible table markup
+
+### Module 4: Links & Media
+- Anchor tags and href types
+- Target attribute
+- Images and alt text
+- Responsive images (srcset, sizes)
+- Picture element
+- Audio and video elements
+
+### Module 5: Forms
+- Form element and action/method
+- Input types (text, email, password, number, date, checkbox, radio, file, range, color)
+- Textarea and select
+- Label and fieldset
+- Required, disabled, readonly, placeholder
+- Form validation attributes (minlength, maxlength, pattern, min, max)
+
+### Module 6: Accessibility
+- ARIA roles
+- ARIA labels and labelledby
+- Tab order and tabindex
+- Skip navigation links
+- Screen reader considerations
+- Keyboard accessibility
+
+### Module 7: SEO & Meta
+- Open Graph tags
+- Favicon
+
+### Module 8: HTML APIs & Modern Features
+- Data attributes
+- Custom data storage (dataset)
+- `<details>` and `<summary>`
+- Web Storage (localStorage, sessionStorage) — markup side
+- Iframe and sandbox attribute
+
+### Module 9: Performance & Best Practices
+- Script loading (defer, async)
+- Lazy loading images
+- HTML minification concepts
+- Proper heading hierarchy
+
+---
+
+## 2. CSS3
+
+### Module 1: Fundamentals
+- Syntax and selectors (element, class, id)
+- Specificity and cascade
+- Inheritance
+- The box model (margin, padding, border, content)
+- `box-sizing: border-box`
+
+### Module 2: Selectors & Combinators
+- Descendant, child, adjacent sibling, general sibling
+- Attribute selectors
+- Pseudo-classes (:hover, :focus, :nth-child, :first-child, :last-child, :not, :is, :where)
+- Pseudo-elements (::before, ::after, ::placeholder, ::selection)
+
+### Module 3: Typography
+- Font properties (family, size, weight, style, line-height, letter-spacing)
+- Web fonts with @font-face
+- Google Fonts integration
+- Text properties (align, transform, decoration, overflow, white-space)
+- CSS units (px, em, rem, %, vw, vh, ch)
+
+### Module 4: Colors & Backgrounds
+- Color formats (hex, rgb, hsl, named)
+- Opacity and rgba/hsla
+- Background properties (color, image, size, position, repeat, attachment)
+- Linear and radial gradients
+- Multiple backgrounds
+
+### Module 5: Layout — Flexbox
+- Flex container (display: flex)
+- flex-direction, flex-wrap, flex-flow
+- justify-content, align-items, align-content
+- Flex children (flex-grow, flex-shrink, flex-basis, flex shorthand)
+- align-self, order
+
+### Module 6: Layout — Grid
+- Grid container (display: grid)
+- grid-template-columns, grid-template-rows
+- `fr` unit, `minmax()`, `repeat()`
+- Grid gap
+- Grid placement (column-start/end, row-start/end)
+- Grid template areas
+- Auto-fill vs auto-fit
+- Implicit grid
+
+### Module 7: Positioning & Z-Index
+- position: static, relative, absolute, fixed, sticky
+- top, right, bottom, left
+- z-index and stacking contexts
+- Overflow (hidden, auto, scroll, clip)
+
+### Module 8: Responsive Design
+- Media queries (@media breakpoints)
+- Mobile-first approach
+- Fluid typography
+- Responsive images in CSS
+- Container queries
+
+### Module 9: Animations & Transitions
+- `transition` (property, duration, timing, delay)
+- `@keyframes`
+- `animation` shorthand
+- animation-fill-mode, animation-iteration-count
+- `transform` (translate, rotate, scale, skew)
+- will-change and performance
+
+### Module 10: Variables & Custom Properties
+- CSS custom properties (--variables)
+- `var()` function
+- Fallback values
+- Dynamic theming with variables
+- Scope and inheritance of variables
+
+### Module 11: CSS Functions
+- `calc()`
+- `clamp()`, `min()`, `max()`
+- `env()`
+- `url()`
+
+### Module 12: Modern Layout Patterns
+- Centering techniques
+- Card layouts
+- Sidebar layouts
+- Responsive grid patterns
+
+### Module 13: Theming & Dark Mode
+- prefers-color-scheme media query
+- Dark mode with CSS variables
+- System-level theme switching
+
+### Module 14: CSS Architecture
+- BEM naming convention (brief overview)
+- Utility-first basics
+- CSS Modules concept
+- Avoiding global conflicts
+- Organizing CSS at scale
+
+### Module 15: Performance & Best Practices
+- CSS specificity management
+- Reducing repaints and reflows
+- Unused CSS removal concepts
+
+---
+
+## 3. JavaScript (ES6+)
+
+### Module 1: Language Foundations
+- Variables (let, const, var)
+- Data types (string, number, boolean, null, undefined, symbol, bigint)
+- Type coercion and typeof
+- Operators (arithmetic, comparison, logical, nullish coalescing, optional chaining)
+- Template literals
+
+### Module 2: Control Flow
+- if / else / else if
+- switch statements
+- Ternary operator
+- Logical short-circuit evaluation
+
+### Module 3: Functions
+- Function declarations vs expressions
+- Arrow functions
+- Default parameters
+- Rest parameters
+- Arguments object
+- IIFE
+
+### Module 4: Scope & Closures
+- Global, function, and block scope
+- Lexical scope
+- Closures and practical use cases
+- Hoisting (var, function declarations)
+- Temporal dead zone
+
+### Module 5: Objects
+- Object literals
+- Property shorthand
+- Computed property names
+- Object destructuring
+- Spread and rest with objects
+- Object methods (Object.keys, Object.values, Object.entries, Object.assign, Object.freeze)
+- `this` keyword
+- Getter and setter
+
+### Module 6: Arrays
+- Array methods — mutating (push, pop, shift, unshift, splice, sort, reverse)
+- Array methods — non-mutating (map, filter, reduce, find, findIndex, some, every, flat, flatMap, includes, indexOf, slice, concat)
+- Array destructuring
+- Spread with arrays
+- Array.from, Array.of
+
+### Module 7: Strings
+- String methods (split, join, trim, includes, startsWith, endsWith, padStart, padEnd, replace, replaceAll, slice, substring, toUpperCase, toLowerCase)
+- Regular expressions basics
+- String.raw
+
+### Module 8: ES6+ Syntax
+- Modules (import / export, default vs named)
+- Destructuring (nested, aliases)
+- Spread and rest
+- Optional chaining (?.)
+- Nullish coalescing (??)
+- Logical assignment (&&=, ||=, ??=)
+
+### Module 9: Prototypes & Classes
+- Prototype chain
+- Class syntax (class, constructor, methods)
+- Inheritance (extends, super)
+- Static methods and properties
+- Private fields (#)
+- instanceof, typeof
+
+### Module 10: Async JavaScript
+- Callbacks and callback hell
+- Promises (then, catch, finally)
+- Promise.all, Promise.allSettled, Promise.race, Promise.any
+- async / await
+- Error handling with try/catch in async
+
+### Module 11: Error Handling
+- try / catch / finally
+- Error types (TypeError, ReferenceError, SyntaxError, RangeError)
+- Custom error classes
+- Throwing errors
+
+### Module 12: The Browser Environment
+- DOM tree and nodes
+- Selecting elements (getElementById, querySelector, querySelectorAll)
+- Modifying DOM (textContent, innerHTML, classList, style, attributes)
+- Creating and removing elements
+- document.createElement, appendChild, insertBefore, remove
+
+### Module 13: Events
+- addEventListener and removeEventListener
+- Event object (target, currentTarget, type)
+- Event bubbling and capturing
+- Event delegation
+- Preventing default behavior
+- Common events (click, input, submit, keydown, mouseover, resize, scroll, load, DOMContentLoaded)
+
+### Module 14: Web APIs
+- Fetch API (GET, POST, error handling)
+- FormData
+- URL and URLSearchParams
+- localStorage and sessionStorage
+- Clipboard API
+- IntersectionObserver
+- ResizeObserver
+- MutationObserver
+- History API
+
+### Module 15: Timers & Scheduling
+- setTimeout and clearTimeout
+- setInterval and clearInterval
+- requestAnimationFrame
+- Debounce and throttle patterns
+
+### Module 16: Iterables
+- Iterables and the iterator protocol
+- for...of loop
+
+### Module 17: JavaScript Runtime
+- Call stack
+- Event loop
+- Task queue vs microtask queue
+- Understanding async execution order
+
+### Module 18: Modern JavaScript Tooling
+- npm and package.json
+- Bundlers (Vite basics)
+- Babel concepts
+- ESLint
+- Prettier
+- ES module vs CommonJS
+
+---
+
+## 4. Git & GitHub
+
+### Module 1: Core Concepts
+- Version control concepts
+- Repository, working directory, staging area
+- Git vs GitHub
+
+### Module 2: Basic Git Operations
+- `git init`, `git clone`
+- `git status`, `git add`, `git commit`
+- `git log`, `git diff`
+- `.gitignore`
+- `git rm`, `git mv`
+
+### Module 3: Branching
+- `git branch` (create, list, delete)
+- `git checkout`, `git switch`
+- `git merge` (fast-forward vs 3-way)
+- Merge conflicts and resolution
+- `git stash`
+
+### Module 4: Remote Repositories
+- `git remote` (add, remove, rename)
+- `git fetch`, `git pull`, `git push`
+- Tracking branches
+- Upstream vs origin
+
+### Module 5: Advanced Git
+- `git rebase` (interactive rebase)
+- `git cherry-pick`
+- `git revert` vs `git reset` (soft, mixed, hard)
+- `git reflog`
+- `git tag`
+
+### Module 6: GitHub Workflows
+- Pull requests and code review
+- Forking and upstream sync
+- GitHub Issues
+- Branch protection rules
+- GitHub Actions basics (covered separately)
+
+### Module 7: Collaboration Conventions
+- Commit message conventions (Conventional Commits)
+- Feature branch workflow
+- Gitflow overview
+- Semantic versioning
+
+---
+
+## 5. TypeScript
+
+### Module 1: Introduction
+- Why TypeScript
+- TypeScript compiler (tsc)
+- tsconfig.json fundamentals
+- Strict mode
+
+### Module 2: Basic Types
+- string, number, boolean, null, undefined
+- any, unknown, never, void
+- Type annotations
+- Type inference
+
+### Module 3: Arrays & Tuples
+- Typed arrays
+- Readonly arrays
+- Tuples
+- Named tuples
+
+### Module 4: Objects & Interfaces
+- Object type annotations
+- Interface declaration
+- Optional properties
+- Readonly properties
+- Index signatures
+- Extending interfaces
+
+### Module 5: Type Aliases & Unions
+- `type` keyword
+- Union types
+- Intersection types
+- Literal types
+- Template literal types
+
+### Module 6: Functions
+- Parameter types and return types
+- Optional and default parameters
+- Rest parameters
+- Function overloads
+- `void` vs `undefined`
+- `never`
+
+### Module 7: Narrowing & Type Guards
+- typeof narrowing
+- instanceof narrowing
+- in operator narrowing
+- Custom type guards (is)
+- Discriminated unions
+- Exhaustive checks with never
+
+### Module 8: Generics
+- Generic functions
+- Generic interfaces
+- Generic classes
+- Generic constraints (extends)
+- Default type parameters
+- `keyof`, `typeof` in generics
+
+### Module 9: Utility Types
+- Partial, Required, Readonly
+- Pick, Omit, Exclude, Extract
+- NonNullable
+- Record
+- ReturnType, Parameters
+- Awaited
+
+### Module 10: Advanced Types
+- Mapped types
+- Conditional types
+- Infer keyword
+- Template literal types
+- Declaration merging
+
+### Module 11: Enums & Const Assertions
+- Numeric and string enums
+- const enums
+- const assertions (as const)
+- Alternatives to enums (union types)
+
+### Module 12: TypeScript with Frameworks
+- TypeScript with React (FC, event types, ref types)
+- Typing API responses
+- `d.ts` declaration files
+- Third-party type packages (`@types/`)
+- Module augmentation basics
+
+---
+
+## 6. React
+
+### Module 1: Foundations
+- What is React and the virtual DOM
+- JSX syntax
+- React vs vanilla DOM manipulation
+- Create React App vs Vite
+- React Developer Tools
+
+### Module 2: Components
+- Function components
+- Props and prop types
+- Children prop
+- Component composition
+- Default props
+
+### Module 3: State
+- useState hook
+- State immutability
+- Updating objects and arrays in state
+- Lifting state up
+- Derived state
+
+### Module 4: Rendering
+- Conditional rendering (&&, ternary)
+- List rendering and keys
+- Fragment (<>)
+- React.StrictMode
+
+### Module 5: Event Handling
+- Synthetic events
+- Event handlers as props
+- Form handling (controlled inputs)
+- Preventing default
+
+### Module 6: Effects
+- useEffect hook
+- Dependency array
+- Cleanup functions
+- Common patterns (fetch on mount, subscriptions)
+- Avoiding infinite loops
+
+### Module 7: Refs
+- useRef for DOM access
+- Persisting values with useRef
+- Forwarding refs (forwardRef)
+- useImperativeHandle
+
+### Module 8: Context
+- createContext
+- useContext
+- Context provider pattern
+- When not to use context
+- Multiple contexts
+
+### Module 9: Reducers
+- useReducer hook
+- Action pattern
+- Reducer function
+- Combining context and reducer
+
+### Module 10: Performance Optimization
+- React.memo
+- useMemo
+- useCallback
+- When to optimize (premature optimization)
+- Profiler DevTools
+
+### Module 11: Custom Hooks
+- Extracting logic into custom hooks
+- Rules of hooks
+- Common custom hooks (useFetch, useLocalStorage, useDebounce)
+
+### Module 12: Forms
+- Controlled vs uncontrolled components
+- React Hook Form
+- Zod integration with React Hook Form
+- Form validation patterns
+
+### Module 13: Data Fetching
+- Fetch + useEffect pattern
+- TanStack Query (useQuery, useMutation, query keys)
+- Stale-while-revalidate
+- Optimistic updates
+- Loading, error, and success states
+- React Query DevTools
+
+### Module 14: Component Patterns
+- Compound components
+- Controlled vs uncontrolled patterns
+- Headless components
+
+### Module 15: Error Handling & Code Splitting
+- Error boundaries
+- React Error Boundary library
+- React.lazy
+- Suspense basics
+
+### Module 16: Portals & Advanced DOM
+- ReactDOM.createPortal
+- Use cases (modals, tooltips)
+
+### Module 17: State Management Libraries
+- Context API limitations
+- Zustand (store, actions, selectors)
+- Choosing state management
+
+### Module 18: Testing
+- Testing Library basics (@testing-library/react)
+- Rendering components
+- Querying elements
+- Simulating events
+- Mocking with vitest / jest
+
+### Module 19: TypeScript with React
+- Typing props
+- Typing state
+- Typing events
+- Typing refs
+- Typing context
+- Generic components
+
+---
+
+## 7. Tailwind CSS
+
+### Module 1: Setup & Configuration
+- Installation (Vite, Laravel Mix)
+- `tailwind.config.js`
+- Content paths
+- PostCSS setup
+
+### Module 2: Core Utilities
+- Spacing (margin, padding, gap)
+- Sizing (width, height, min/max)
+- Typography (font-size, weight, color, align)
+- Colors and opacity
+- Borders (width, radius, color)
+- Shadows
+
+### Module 3: Flexbox & Grid Utilities
+- Flex utilities (flex, justify, items, gap)
+- Grid utilities (grid-cols, col-span, row-span)
+- Container and max-width
+- Centering patterns
+
+### Module 4: Responsive Design
+- Breakpoint prefixes (sm, md, lg, xl, 2xl)
+- Mobile-first strategy
+- Hiding and showing at breakpoints
+
+### Module 5: State & Interactive Utilities
+- Hover, focus, active variants
+- Focus-visible
+- Group and group-hover
+- Peer and peer state
+- Dark mode (`dark:`)
+
+### Module 6: Customization
+- Extending the theme (colors, spacing, fonts)
+- Overriding defaults
+- Custom utilities with `@layer`
+- `@apply` directive (and when to avoid it)
+- Arbitrary values with square brackets
+
+### Module 7: Animations & Effects
+- Transition utilities
+- Transform (scale, rotate, translate)
+- Animation utilities (spin, ping, pulse, bounce)
+- Custom animations
+
+### Module 8: Best Practices
+- `cn()` utility with clsx + tailwind-merge
+- Component abstraction
+- Avoiding specificity conflicts
+- Handling dynamic classes
+- Class organization conventions
+
+---
+
+## 8. PHP
+
+### Module 1: Introduction & Setup
+- PHP overview and role in modern web development
+- PHP 8.3+ features overview
+- Installing PHP and Composer
+- php.ini basics
+- Running PHP from CLI
+- PHP built-in server
+
+### Module 2: Variables & Data Types
+- Variable declaration and naming
+- Scalar types (int, float, string, bool)
+- null type
+- Type juggling and strict_types
+- Type casting
+- Constants and define()
+
+### Module 3: Operators
+- Arithmetic operators
+- Comparison operators (== vs ===)
+- Logical operators
+- String operators
+- Null coalescing operator (??)
+- Spaceship operator (<=>)
+- Spread operator (...)
+
+### Module 4: Control Flow
+- if / elseif / else
+- switch statements
+- match expressions
+- for, while, do-while loops
+- foreach loop
+- break, continue, return
+
+### Module 5: Functions
+- Declaring and calling functions
+- Parameters and default values
+- Type declarations (parameter and return types)
+- Nullable types (?type)
+- Union types (int|string)
+- Variadic functions (...)
+- Named arguments
+- Return type declarations
+- void return type
+
+### Module 6: Arrays
+- Indexed arrays
+- Associative arrays
+- Multidimensional arrays
+- Array functions (array_map, array_filter, array_reduce, array_merge, array_slice, array_splice, in_array, array_key_exists, array_keys, array_values, array_unique, array_flip, array_combine, array_diff, array_intersect, usort)
+- Spread operator in arrays
+- Array unpacking
+
+### Module 7: Strings
+- String functions (strlen, str_contains, str_starts_with, str_ends_with, str_replace, str_pad, str_repeat, substr, strtolower, strtoupper, trim, explode, implode, sprintf, number_format)
+- Heredoc and nowdoc syntax
+- String interpolation
+- Regular expressions (preg_match, preg_replace, preg_split)
+
+### Module 8: Object-Oriented Programming
+- Classes and objects
+- Constructors and destructors
+- Access modifiers (public, protected, private)
+- Static properties and methods
+- Constants in classes
+- Inheritance and method overriding
+- Abstract classes and methods
+- Final classes and methods
+- Object cloning
+- Object comparison (== vs ===)
+
+### Module 9: Interfaces & Traits
+- Interface declaration and implementation
+- Implementing multiple interfaces
+- Interface constants
+- Trait declaration and use
+- Trait conflict resolution
+- Abstract methods in traits
+
+### Module 10: Namespaces & Autoloading
+- Namespace declaration
+- Use statements and aliases
+- PSR-4 autoloading standard
+- Composer autoloading integration
+- Class, interface, and trait naming conventions
+
+### Module 11: Enums
+- Backed enums (string, int)
+- Pure enums
+- Enum methods
+- Enum interfaces
+- Enum cases() method
+- Using enums in match expressions
+
+### Module 12: Match Expressions
+- match vs switch
+- Strict comparison in match
+- No-match exception
+- Complex match conditions
+- Match with no-argument
+
+### Module 13: Error & Exception Handling
+- Error types (Error, TypeError, ValueError)
+- try / catch / finally
+- Custom exception classes
+- Exception hierarchy
+- set_exception_handler
+- Throwing exceptions
+- When to catch vs propagate
+
+### Module 14: Closures & Anonymous Functions
+- Anonymous function syntax
+- Closures and `use` keyword
+- Closures by reference
+- Arrow functions (fn =>)
+- Callable types
+- First-class callable syntax
+
+### Module 15: Generators
+- yield keyword
+- Generator functions
+- Generator return values
+- yield from
+- Practical use cases (large data sets)
+
+### Module 16: Attributes
+- Declaring attributes (#[Attribute])
+- Built-in PHP attributes
+- Reading attributes via reflection
+- Custom attribute classes
+- Attribute targets
+
+### Module 17: Dependency Injection Concepts
+- Constructor injection
+- Interface-based injection
+- Service container concept
+- Inversion of control
+
+### Module 18: File Handling
+- Reading files (file_get_contents, fopen, fread, fgets)
+- Writing files (file_put_contents, fwrite)
+- File and directory functions (file_exists, is_file, is_dir, mkdir, unlink, rename, glob)
+- SplFileInfo and SplFileObject
+- Streams overview
+
+### Module 19: Logging
+- error_log basics
+- PSR-3 Logger interface
+- Monolog overview
+- Log levels
+- Contextual logging
+
+### Module 20: PHPUnit
+- PHPUnit setup
+- Test class structure
+- Assertions (assertEquals, assertSame, assertInstanceOf, etc.)
+- Data providers
+- Mocking with PHPUnit (createMock, getMockBuilder)
+- setUp and tearDown
+- Test naming conventions
+
+### Module 21: Modern PHP Features (8.0–8.3)
+- Constructor property promotion
+- Named arguments
+- Fibers (overview)
+- Readonly properties and classes
+- First-class callable syntax
+- Intersection types
+- DNF types
+- `json_validate()`
+- Typed class constants
+- `#[\Override]` attribute
+
+---
+
+## 9. Composer
+
+### Module 1: Introduction & Setup
+- What is Composer
+- Installing Composer (globally)
+- Composer vs npm
+- composer.phar vs global install
+
+### Module 2: composer.json
+- name, description, type fields
+- require and require-dev
+- autoload configuration (PSR-4)
+- scripts section
+- version constraints syntax
+
+### Module 3: composer.lock
+- Purpose of lock file
+- Committing lock file
+- composer install vs composer update
+- Reproducible builds
+
+### Module 4: Dependency Management
+- composer require
+- composer remove
+- composer update (package-specific)
+- composer show
+- composer outdated
+- Packagist overview
+
+### Module 5: Version Constraints
+- Exact versions
+- Wildcard constraints (~, ^)
+- Range constraints (>=, <)
+- Stability flags (@dev, @stable)
+- Semantic versioning (major.minor.patch)
+
+### Module 6: Autoloading & Scripts
+- PSR-4 autoloading setup
+- composer dump-autoload
+- classmap autoloading
+- files autoloading
+- composer scripts (post-install-cmd, post-update-cmd)
+- Running scripts
+
+---
+
+## 10. Laravel
+
+### Module 1: Introduction & Setup
+- Laravel 12 overview
+- Installing via Composer (laravel new)
+- Directory structure
+- Artisan CLI overview
+- Environment (.env) configuration
+- Laravel Sail (Docker dev environment)
+
+### Module 2: Routing
+- Basic routing (GET, POST, PUT, PATCH, DELETE)
+- Route parameters and optional parameters
+- Route naming
+- Route groups
+- Route prefixes and namespaces
+- Route model binding
+- API routes (api.php)
+- Fallback routes
+
+### Module 3: Controllers
+- Creating controllers (Artisan)
+- Single action controllers (__invoke)
+- Resource controllers
+- Dependency injection in controllers
+- Returning responses from controllers
+
+### Module 4: Middleware
+- Built-in middleware
+- Creating custom middleware
+- Registering middleware (global, route, group)
+- Middleware parameters
+- Terminable middleware
+
+### Module 5: Requests
+- Request class and dependency injection
+- Input retrieval (input, query, post)
+- File uploads (file, store)
+- Request headers and IP
+- Checking request method and path
+- Custom Form Request classes
+
+### Module 6: Responses
+- response() helper
+- JSON responses
+- Redirects (redirect(), back())
+- Response macros
+- Streaming responses
+- Setting headers and cookies
+
+### Module 7: Validation
+- Validating in controllers
+- Form Request validation
+- Available validation rules
+- Custom validation rules
+- Validation error messages
+- After validation hooks
+
+### Module 8: Service Container
+- Binding (bind, singleton, instance)
+- Resolving from the container
+- Contextual binding
+- Tagging
+- Extending bindings
+
+### Module 9: Service Providers
+- Creating service providers
+- register() vs boot() methods
+- Registering providers in config/app.php
+- Deferred providers
+- Package service providers
+
+### Module 10: Blade Templating
+- Blade syntax overview
+- Template inheritance (@extends, @section, @yield)
+- Components and slots
+- Directives (@if, @foreach, @forelse, @unless, @auth, @guest)
+- @include and @each
+- Raw PHP in Blade (@php)
+- Custom directives
+
+### Module 11: Artisan CLI
+- Built-in commands
+- Creating custom commands
+- Command arguments and options
+- Calling commands programmatically
+- Scheduling Artisan commands
+
+### Module 12: Environment & Configuration
+- .env file structure
+- env() vs config()
+- Config files in config/
+- Environment-specific configuration
+- Caching configuration (config:cache)
+- User secrets (development)
+
+### Module 13: File Storage
+- Storage facade
+- Local, public, and S3 disks
+- Storing and retrieving files
+- File URLs and visibility
+- Symbolic links (storage:link)
+- Custom storage disks
+
+### Module 14: Mail
+- Mailable classes
+- Mail facades and send()
+- Markdown mailables
+- Mail queueing
+- Mail testing
+- SMTP and Mailgun configuration
+
+### Module 15: Notifications
+- Notification classes
+- Mail, database, and Slack channels
+- Sending notifications (Notifiable trait)
+- Queued notifications
+- On-demand notifications
+
+### Module 16: Events & Listeners
+- Defining and dispatching events
+- Creating listeners
+- Registering in EventServiceProvider
+- Queued listeners
+- Event subscribers
+
+### Module 17: Broadcasting (Overview)
+- Broadcasting concepts
+- Broadcast events
+- Channels (public, private, presence)
+- Laravel Echo client-side overview
+- Pusher and Reverb drivers
+
+### Module 18: Task Scheduling
+- Defining scheduled tasks in routes/console.php
+- Frequency methods (hourly, daily, cron)
+- Scheduling Artisan commands
+- Scheduling closures
+- Running the scheduler in production
+
+### Module 19: Caching
+- Cache facade
+- Cache drivers (file, database, Redis)
+- Storing and retrieving cache
+- Cache tags
+- Cache invalidation
+- Remember and rememberForever
+- Cache locking
+
+### Module 20: Logging
+- Log facade
+- Log channels and stacks
+- Log levels
+- Contextual logging
+- Daily log files
+- Serilog / Slack log channels
+- Custom log channels
+
+---
+
+## 11. Eloquent ORM
+
+### Module 1: Models
+- Creating Eloquent models (Artisan)
+- Model conventions (table name, primary key)
+- Mass assignment (fillable, guarded)
+- Timestamps (created_at, updated_at)
+- Connecting models to custom tables
+
+### Module 2: Basic CRUD
+- Creating records (create, save, insert)
+- Reading records (find, findOrFail, first, firstOrFail)
+- Updating records (update, save)
+- Deleting records (delete, destroy)
+- Upserting (updateOrCreate, firstOrCreate)
+
+### Module 3: Query Builder
+- where, orWhere, whereIn, whereBetween, whereNull
+- orderBy, latest, oldest
+- limit, offset
+- select, distinct
+- raw expressions (whereRaw, selectRaw)
+- groupBy, having
+- Chunking results
+
+### Module 4: Relationships
+- One-to-one (hasOne, belongsTo)
+- One-to-many (hasMany, belongsTo)
+- Many-to-many (belongsToMany, pivot table)
+- Has-many-through
+- Polymorphic relationships (morphTo, morphMany, morphToMany)
+
+### Module 5: Eager Loading
+- with() for eager loading
+- Nested eager loading
+- Lazy eager loading (load)
+- Constraining eager loads
+- N+1 problem prevention
+
+### Module 6: Collections
+- Eloquent Collection vs Base Collection
+- Common collection methods (map, filter, pluck, groupBy, sortBy, first, last, each, reject, contains, unique, flatten, chunk, zip, keyBy)
+- Lazy collections
+- Custom collection classes
+
+### Module 7: Migrations
+- Creating migrations (Artisan)
+- Schema facade (create, table, drop, rename)
+- Column types
+- Column modifiers (nullable, default, unsigned)
+- Adding and dropping indexes
+- Foreign key constraints
+- Running and rolling back migrations
+
+### Module 8: Seeders & Factories
+- Creating seeders
+- DatabaseSeeder class
+- Model factories (definition method)
+- Faker integration
+- Factory states and sequences
+- Creating related models with factories
+- Running seeders
+
+### Module 9: Accessors & Mutators
+- Defining accessors (Attribute::make)
+- Defining mutators
+- Casting with accessors
+- Appending custom attributes
+- get and set patterns
+
+### Module 10: Casts
+- Built-in casts (integer, float, boolean, array, json, datetime, encrypted)
+- Custom cast classes
+- Enum casting
+- Immutable date casting
+
+### Module 11: Scopes
+- Local scopes
+- Global scopes
+- Applying and removing global scopes
+- Dynamic scopes
+
+### Module 12: Pagination
+- paginate() method
+- simplePaginate()
+- Cursor pagination (cursorPaginate)
+- Returning pagination in JSON APIs
+- Custom pagination
+
+### Module 13: Transactions
+- DB::transaction()
+- Manual begin/commit/rollback
+- Handling deadlocks and retries
+- Nested transactions (savepoints)
+
+### Module 14: Soft Deletes
+- SoftDeletes trait
+- deleted_at column
+- Querying soft-deleted records (withTrashed, onlyTrashed)
+- Restoring and force deleting
+
+### Module 15: Performance Optimization
+- AsNoTracking equivalent (read-only queries)
+- select() for column limiting
+- Chunking large datasets
+- Lazy loading vs eager loading tradeoffs
+- Indexing strategy
+- Query logging and debugging (DB::listen, toSql)
+
+---
+
+## 12. Authentication & Authorization
+
+### Module 1: Fundamentals
+- Authentication vs authorization
+- Stateless vs session-based auth
+- HTTPS requirement
+- Laravel auth overview
+
+### Module 2: Laravel Authentication
+- Laravel Breeze setup
+- Login, register, logout flow
+- Remember me functionality
+- Auth facade (Auth::user, Auth::check, Auth::id)
+- Authentication guards
+- Custom guards
+
+### Module 3: Laravel Sanctum
+- SPA authentication with Sanctum
+- API token authentication
+- Token abilities (scopes)
+- Token expiry and revocation
+- Protecting routes with auth:sanctum
+
+### Module 4: Laravel Passport (Overview)
+- Passport vs Sanctum comparison
+- OAuth2 server capabilities
+- When to use Passport
+- Client credentials grant
+- Authorization code grant
+
+### Module 5: JWT Authentication
+- JWT structure (header, payload, signature)
+- jwt-auth package (tymon/jwt-auth)
+- Generating and validating JWTs
+- Refresh tokens
+- Protecting routes with JWT middleware
+
+### Module 6: OAuth 2.0
+- OAuth 2.0 flows overview
+- Laravel Socialite
+- Google and GitHub login
+- Handling OAuth callbacks
+- Storing social provider tokens
+
+### Module 7: Email Verification
+- MustVerifyEmail interface
+- Email verification middleware
+- Resending verification email
+- Custom verification logic
+
+### Module 8: Password Reset
+- Password reset flow
+- Password broker
+- Reset link generation
+- Custom reset views and logic
+- Password reset throttling
+
+### Module 9: Policies
+- Creating policies (Artisan)
+- Registering policies
+- Policy methods (view, create, update, delete)
+- Authorizing via policy in controllers
+- Policy responses (allow, deny)
+
+### Module 10: Gates
+- Defining gates
+- Gate::define
+- Checking gates (Gate::allows, Gate::denies, can())
+- Gates vs policies comparison
+- Before and after gate hooks
+
+### Module 11: Roles & Permissions
+- Role-based access control concepts
+- Spatie Laravel Permission package
+- Assigning roles and permissions to users
+- Checking roles and permissions
+- Middleware for role/permission protection
+- Super admin bypass
+
+---
+
+## 13. REST API
+
+### Module 1: HTTP Fundamentals
+- HTTP/1.1 vs HTTP/2
+- Request and response structure
+- HTTP methods (GET, POST, PUT, PATCH, DELETE, OPTIONS, HEAD)
+- Idempotency
+- Safe methods
+
+### Module 2: Status Codes
+- 2xx (200, 201, 204)
+- 3xx (301, 302, 304)
+- 4xx (400, 401, 403, 404, 409, 422, 429)
+- 5xx (500, 502, 503)
+- When to use each
+
+### Module 3: REST Principles
+- Statelessness
+- Resource naming conventions
+- URL structure best practices
+- Singular vs plural nouns
+- Nested resources
+- REST constraints
+
+### Module 4: Request & Response Design
+- Request headers (Authorization, Content-Type, Accept)
+- Response headers (Cache-Control, ETag, Location)
+- JSON response structure conventions
+- Envelope vs flat responses
+- Error response format
+
+### Module 5: Laravel API Resources
+- JsonResource class
+- ResourceCollection
+- Conditional attributes
+- Nested resources
+- Pagination with resources
+- Wrapping and unwrapping
+
+### Module 6: Versioning
+- URI versioning (/api/v1/)
+- Header versioning
+- Versioning strategy tradeoffs
+- Maintaining backward compatibility
+
+### Module 7: Filtering, Sorting & Pagination
+- Query param-based filtering
+- Sorting by field and direction
+- Limit/offset pagination
+- Cursor-based pagination
+- Total count in responses
+
+### Module 8: Security
+- HTTPS enforcement
+- Bearer token authentication
+- CORS configuration in Laravel
+- Rate limiting (throttle middleware)
+- Input validation
+- OWASP API Security Top 10 awareness
+
+### Module 9: Documentation & Testing
+- OpenAPI / Swagger (L5-Swagger)
+- Documenting endpoints
+- Request/response schemas
+- Postman collections
+- API testing with Postman / HTTP files
+- Testing APIs with PHPUnit
+
+---
+
+## 14. MySQL
+
+### Module 1: Fundamentals
+- Relational database concepts
+- MySQL vs other databases
+- MySQL Workbench and CLI
+- Connecting to MySQL from Laravel
+
+### Module 2: Data Types
+- Integer types (INT, BIGINT, SMALLINT, TINYINT)
+- Text types (VARCHAR, TEXT, CHAR)
+- Numeric types (DECIMAL, FLOAT, DOUBLE)
+- BOOLEAN (TINYINT(1))
+- Date/time types (DATETIME, TIMESTAMP, DATE, TIME)
+- JSON type
+- BINARY and VARBINARY
+
+### Module 3: DDL — Schema Design
+- CREATE TABLE
+- ALTER TABLE
+- DROP TABLE
+- Constraints (NOT NULL, UNIQUE, CHECK, DEFAULT)
+- PRIMARY KEY and FOREIGN KEY
+- ON DELETE (CASCADE, SET NULL, RESTRICT)
+- Database and schema concepts
+
+### Module 4: DML — CRUD
+- INSERT (single and multi-row)
+- SELECT (basic to complex)
+- UPDATE (with WHERE)
+- DELETE (with WHERE)
+- REPLACE INTO and INSERT ... ON DUPLICATE KEY UPDATE
+
+### Module 5: Querying
+- WHERE clause and operators
+- AND, OR, NOT
+- LIKE and wildcards
+- IN, BETWEEN
+- IS NULL, IS NOT NULL
+- LIMIT and OFFSET
+- ORDER BY (ASC, DESC)
+
+### Module 6: Joins
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- FULL OUTER JOIN (emulation in MySQL)
+- SELF JOIN
+- CROSS JOIN
+- Joining 3+ tables
+
+### Module 7: Aggregation
+- COUNT, SUM, AVG, MIN, MAX
+- GROUP BY
+- HAVING
+- DISTINCT
+
+### Module 8: Subqueries, CTEs & Views
+- Subqueries in WHERE, FROM, SELECT
+- EXISTS and NOT EXISTS
+- CTEs (WITH clause)
+- Recursive CTEs
+- CREATE VIEW
+- Updatable views
+
+### Module 9: Indexes
+- Why indexes matter
+- PRIMARY, UNIQUE, INDEX
+- Composite indexes
+- FULLTEXT indexes
+- EXPLAIN and query execution plans
+- When not to index
+- Index maintenance
+
+### Module 10: Stored Procedures & Functions
+- Creating stored procedures
+- Input and output parameters
+- Scalar functions
+- When to use stored procedures vs application logic
+
+### Module 11: Transactions
+- BEGIN, COMMIT, ROLLBACK
+- SAVEPOINT
+- Isolation levels (READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE)
+- Deadlocks and prevention
+
+### Module 12: Window Functions
+- ROW_NUMBER, RANK, DENSE_RANK
+- LEAD, LAG
+- SUM OVER, AVG OVER
+- PARTITION BY
+
+### Module 13: JSON Support
+- JSON column type
+- JSON_EXTRACT and -> shorthand
+- JSON_SET, JSON_REMOVE, JSON_ARRAY, JSON_OBJECT
+- Querying JSON data in WHERE
+
+### Module 14: Security & Permissions
+- MySQL users and hosts
+- GRANT and REVOKE
+- Least privilege principle
+- Password management
+- SSL connections
+
+### Module 15: Performance & Maintenance
+- Query execution plans (EXPLAIN, EXPLAIN ANALYZE)
+- Slow query log
+- Index fragmentation and OPTIMIZE TABLE
+- Connection pooling
+- Database backups (mysqldump, binary logs)
+- Replication overview
+
+---
+
+## 15. Redis
+
+### Module 1: Fundamentals
+- What Redis is and why use it
+- In-memory vs persistent storage
+- Redis vs Memcached
+- Redis data model (key-value)
+- Connecting to Redis from Laravel (Predis, PhpRedis)
+
+### Module 2: Core Data Structures
+- Strings (SET, GET, MSET, MGET, INCR, DECR)
+- Lists (LPUSH, RPUSH, LRANGE, LPOP, RPOP)
+- Hashes (HSET, HGET, HGETALL, HDEL)
+- Sets (SADD, SMEMBERS, SISMEMBER, SINTER, SUNION)
+- Sorted Sets (ZADD, ZRANGE, ZRANK, ZREM)
+
+### Module 3: Key Management
+- Key naming conventions
+- TTL and expiry (EXPIRE, TTL, PERSIST)
+- KEYS vs SCAN (production-safe patterns)
+- DEL and UNLINK
+- EXISTS
+
+### Module 4: Caching Patterns
+- Cache-aside pattern
+- Cache invalidation strategies
+- TTL-based expiry
+- Cache stampede prevention
+- Cache warming
+
+### Module 5: Use Cases in Production
+- Session storage
+- Rate limiting with Redis
+- Distributed locks (SET NX with TTL)
+- Pub/Sub pattern (PUBLISH, SUBSCRIBE)
+- Leaderboards with Sorted Sets
+
+### Module 6: Redis in Laravel
+- Laravel Cache facade with Redis driver
+- Redis facade direct usage
+- Session driver (Redis)
+- Queue driver (Redis)
+- Configuring Redis in config/database.php
+
+### Module 7: Job Queues with Redis
+- Queue driver setup
+- Redis queue workers
+- Horizon integration (see Queues & Jobs)
+- Monitoring queue health
+
+### Module 8: Performance & Persistence
+- RDB vs AOF persistence
+- Memory management
+- Eviction policies (LRU, LFU, volatile-*)
+- Redis Cluster overview
+- Monitoring with Redis INFO
+
+---
+
+## 16. Queues & Jobs
+
+### Module 1: Queue Fundamentals
+- Why use queues
+- Synchronous vs asynchronous processing
+- Queue drivers (sync, database, Redis, SQS)
+- Configuring queue driver (.env)
+
+### Module 2: Jobs
+- Creating job classes (Artisan)
+- handle() method
+- Constructor injection in jobs
+- SerializesModels trait
+- InteractsWithQueue trait
+- Dispatching jobs (dispatch, dispatchNow)
+- Chaining jobs
+
+### Module 3: Queue Workers
+- Running queue workers (queue:work)
+- queue:listen vs queue:work
+- Worker options (--queue, --tries, --timeout)
+- Graceful shutdown
+- Supervisor configuration for production
+
+### Module 4: Failed Jobs
+- Failed job tracking (failed_jobs table)
+- queue:failed, queue:retry, queue:flush
+- Failed job events
+- Custom failure handling (failed() method)
+
+### Module 5: Retries & Timeouts
+- $tries property
+- $timeout property
+- $backoff (retry delay)
+- Exponential backoff
+- Maximum exceptions before failure
+
+### Module 6: Rate Limiting Jobs
+- WithoutOverlapping middleware
+- ThrottlesExceptions middleware
+- Rate limiting job processing
+
+### Module 7: Scheduling
+- Task scheduling in routes/console.php
+- Frequency methods
+- Scheduled job dispatching
+- Preventing overlapping scheduled tasks
+- Running the scheduler (cron entry)
+
+### Module 8: Horizon (Overview)
+- What is Laravel Horizon
+- Horizon dashboard
+- Queue balancing strategies
+- Monitoring throughput and runtime
+- Horizon configuration (horizon.php)
+- Deploying Horizon with Supervisor
+
+### Module 9: Events & Notifications via Queue
+- Queued event listeners
+- Queued notifications
+- Broadcasting via queued jobs
+
+### Module 10: Testing Queues
+- Queue::fake()
+- assertPushed, assertNotPushed
+- Testing job handle logic directly
+
+---
+
+## 17. Docker
+
+### Module 1: Fundamentals
+- Containers vs virtual machines
+- Docker architecture (client, daemon, registry)
+- Images vs containers
+- Docker Hub
+- Docker Desktop
+
+### Module 2: Docker CLI Basics
+- `docker pull`, `docker run`
+- `docker ps`, `docker stop`, `docker rm`
+- `docker images`, `docker rmi`
+- `docker exec -it`
+- `docker logs`
+- Port mapping (-p)
+- Volume mounting (-v)
+
+### Module 3: Dockerfile
+- FROM, RUN, COPY, ADD
+- WORKDIR, EXPOSE, CMD, ENTRYPOINT
+- ENV and ARG
+- Layer caching
+- `.dockerignore`
+
+### Module 4: Dockerizing Laravel
+- Base images (php:8.3-fpm, nginx)
+- Installing PHP extensions in Docker
+- Composer install in Docker
+- nginx configuration for Laravel
+- Environment variable configuration in containers
+- Health checks in Docker
+
+### Module 5: Multi-Stage Builds
+- Multi-stage build syntax
+- Builder stage vs production stage
+- Reducing final image size
+- Laravel multi-stage example
+
+### Module 6: Docker Compose
+- `docker-compose.yml` structure
+- Services, networks, volumes
+- `depends_on`
+- Environment variables in compose
+- `docker compose up/down/build/logs`
+- Named volumes
+- Composing Laravel + MySQL + Redis + Nginx
+
+### Module 7: Networking
+- Bridge networks
+- Host networking
+- Service name DNS resolution in compose
+- Exposing ports vs internal ports
+
+### Module 8: Volumes & Data Persistence
+- Anonymous volumes
+- Named volumes
+- Bind mounts
+- Volume backup concepts
+
+### Module 9: Production Patterns
+- Non-root user in containers
+- Health checks in Dockerfile
+- Environment-based config
+- Secrets in Docker
+- Resource limits
+
+### Module 10: Container Registry
+- Docker Hub
+- GitHub Container Registry (ghcr.io)
+- Tagging images (latest, git SHA, semver)
+- Pushing and pulling from registries
+
+### Module 11: Docker in CI/CD
+- Building images in GitHub Actions
+- Caching Docker layers in CI
+- Pushing to registry from CI
+- Deploying with Docker in CD pipeline
+
+### Module 12: Docker Best Practices
+- Minimal base images (alpine variants)
+- One process per container
+- Externalize configuration
+- Logging to stdout/stderr
+- Image scanning for vulnerabilities
+
+---
+
+## 18. CI/CD (GitHub Actions)
+
+### Module 1: Concepts
+- CI vs CD (continuous delivery vs deployment)
+- Pipeline stages (build, test, deploy)
+- Triggers and automation
+- GitHub Actions vs alternatives
+
+### Module 2: Workflow Basics
+- `.github/workflows/` directory
+- YAML syntax
+- `on` trigger types (push, pull_request, schedule, workflow_dispatch)
+- `jobs` and `steps`
+- `runs-on`
+
+### Module 3: Actions & Steps
+- `uses` (third-party actions)
+- `run` (shell commands)
+- `actions/checkout`
+- `actions/setup-php` (shivammathur)
+- Action versions and pinning
+
+### Module 4: Environment & Secrets
+- Repository secrets
+- Environment secrets
+- `env` in workflows
+- `${{ secrets.SECRET_NAME }}`
+- Environment files
+
+### Module 5: Job Strategies
+- `needs` (job dependencies)
+- Matrix strategy
+- `if` conditions
+- Job outputs and artifact passing
+- `continue-on-error`
+- Timeouts
+
+### Module 6: PHP & Laravel Build Workflows
+- Installing Composer dependencies
+- PHP linting (php -l)
+- Running PHPUnit tests
+- Laravel config caching in CI
+- Code coverage reporting
+- PR status checks
+
+### Module 7: Docker Build & Push Workflow
+- Building Docker images in Actions
+- Layer caching (`cache-from`, `cache-to`)
+- Pushing to GitHub Container Registry
+- Tagging with git SHA or version
+
+### Module 8: Deployment Workflows
+- Deploy to Laravel Cloud
+- Deploy to Railway
+- Environment-based deploy (staging vs production)
+- Rollback patterns
+- Notifications on failure
+
+---
+
+## 19. Deployment
+
+### Module 1: Deployment Concepts
+- Environments (local, staging, production)
+- Zero-downtime deployment
+- Environment parity
+- Blue-green deployment overview
+- Rolling deployments overview
+
+### Module 2: DNS & Domains
+- Domain registrar and DNS provider
+- A, CNAME, TXT records
+- DNS propagation
+- Subdomain configuration
+- Custom domains
+- SSL/TLS certificate basics
+
+### Module 3: Laravel Cloud
+- Laravel Cloud overview
+- Deploying Laravel apps
+- Environment variables in Laravel Cloud
+- Database and Redis provisioning
+- Custom domains and SSL
+- Zero-downtime deploys
+
+### Module 4: Railway
+- Project and service creation
+- Deploying Laravel apps
+- Docker-based deployment on Railway
+- MySQL / PostgreSQL on Railway
+- Redis on Railway
+- Private networking between services
+- Custom domains
+
+### Module 5: Docker-Based Deployment
+- Railway with Docker
+- Container-based deployment flow
+- Environment variables in containers
+- Health checks in production
+- Nginx + php-fpm container setup
+
+### Module 6: Environment Variables in Production
+- Secrets management in cloud platforms
+- Avoiding .env in version control
+- Runtime vs build-time variables
+- Validating env vars on startup (App\Providers)
+
+### Module 7: Databases in Production
+- Managed MySQL (PlanetScale, Railway, AWS RDS)
+- Connection pooling in production
+- Database backups
+- Migration strategy for production (php artisan migrate --force)
+- Connection string management
+
+### Module 8: Queue Workers in Production
+- Supervisor setup for queue workers
+- Horizon in production
+- Restarting workers on deploy (queue:restart)
+- Monitoring failed jobs
+
+### Module 9: Logging & Observability
+- Centralized logging (Laravel Telescope, Sentry)
+- Structured logging in production
+- Error tracking (Sentry basics)
+- Uptime monitoring
+- Alerting
+
+### Module 10: Security in Production
+- HTTPS enforcement
+- HTTP security headers
+- Environment isolation
+- Least privilege access
+- Secrets rotation basics
+- APP_DEBUG=false in production
+- Trusted proxies configuration

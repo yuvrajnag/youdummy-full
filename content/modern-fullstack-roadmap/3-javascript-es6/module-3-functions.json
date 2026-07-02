@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Functions",
+    "slug": "module-3-functions",
+    "roadmapTitle": "Modern Full Stack",
+    "roadmapId": "modern-fullstack-roadmap",
+    "moduleTitle": "JavaScript (ES6+)",
+    "moduleIndex": 2,
+    "topicIndex": 2,
+    "difficulty": "Beginner",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Functions"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

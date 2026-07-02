@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Performance & Best Practices",
+    "slug": "module-15-performance-best-practices",
+    "roadmapTitle": "Modern Full Stack",
+    "roadmapId": "modern-fullstack-roadmap",
+    "moduleTitle": "CSS3",
+    "moduleIndex": 1,
+    "topicIndex": 14,
+    "difficulty": "Beginner",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Performance & Best Practices"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

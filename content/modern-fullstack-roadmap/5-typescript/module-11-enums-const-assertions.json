@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Enums & const assertions",
+    "slug": "module-11-enums-const-assertions",
+    "roadmapTitle": "Modern Full Stack",
+    "roadmapId": "modern-fullstack-roadmap",
+    "moduleTitle": "TypeScript",
+    "moduleIndex": 4,
+    "topicIndex": 10,
+    "difficulty": "Beginner",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Enums & const assertions"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

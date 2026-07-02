@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Inheritance Mapping",
+    "slug": "module-4-inheritance-mapping",
+    "roadmapTitle": "Java Full Stack",
+    "roadmapId": "java-fullstack-roadmap",
+    "moduleTitle": "Spring Data JPA (Hibernate)",
+    "moduleIndex": 11,
+    "topicIndex": 3,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Inheritance Mapping"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

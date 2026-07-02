@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Transactions",
+    "slug": "module-11-transactions",
+    "roadmapTitle": "PHP Full Stack",
+    "roadmapId": "php-fullstack-roadmap",
+    "moduleTitle": "MySQL",
+    "moduleIndex": 13,
+    "topicIndex": 10,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Transactions"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

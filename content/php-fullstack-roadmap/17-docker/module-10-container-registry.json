@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Container Registry",
+    "slug": "module-10-container-registry",
+    "roadmapTitle": "PHP Full Stack",
+    "roadmapId": "php-fullstack-roadmap",
+    "moduleTitle": "Docker",
+    "moduleIndex": 16,
+    "topicIndex": 9,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Container Registry"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Validation",
+    "slug": "module-7-validation",
+    "roadmapTitle": ".NET Full Stack",
+    "roadmapId": "dotnet-fullstack-roadmap",
+    "moduleTitle": "ASP.NET Core",
+    "moduleIndex": 9,
+    "topicIndex": 6,
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Validation"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

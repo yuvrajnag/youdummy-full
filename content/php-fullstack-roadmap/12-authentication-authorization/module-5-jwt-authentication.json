@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "JWT Authentication",
+    "slug": "module-5-jwt-authentication",
+    "roadmapTitle": "PHP Full Stack",
+    "roadmapId": "php-fullstack-roadmap",
+    "moduleTitle": "Authentication & Authorization",
+    "moduleIndex": 11,
+    "topicIndex": 4,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of JWT Authentication"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}

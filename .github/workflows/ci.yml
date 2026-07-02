@@ -1,0 +1,67 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  frontend-build:
+    name: Frontend Lint & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          node-version: '20'
+
+      - name: Install pnpm
+        run: npm install -g pnpm
+
+      - name: Install Dependencies
+        working-directory: ./frontend
+        run: pnpm install
+
+      - name: Lint Code
+        working-directory: ./frontend
+        run: pnpm lint
+
+      - name: Build Project
+        working-directory: ./frontend
+        run: pnpm build
+        
+      # Placeholder for future tests
+      # - name: Run Tests
+      #   working-directory: ./frontend
+      #   run: pnpm test
+
+  backend-check:
+    name: Backend Lint & Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.13'
+
+      - name: Install Dependencies
+        working-directory: ./backend
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Django Check
+        working-directory: ./backend
+        run: python manage.py check
+        
+      # Placeholder for future tests
+      # - name: Run Tests
+      #   working-directory: ./backend
+      #   run: python manage.py test

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Relationships",
+    "slug": "module-4-relationships",
+    "roadmapTitle": ".NET Full Stack",
+    "roadmapId": "dotnet-fullstack-roadmap",
+    "moduleTitle": "Entity Framework Core",
+    "moduleIndex": 10,
+    "topicIndex": 3,
+    "difficulty": "Advanced",
+    "estimatedMinutes": 10,
+    "lastUpdated": "2026-06-30",
+    "status": "coming_soon"
+  },
+  "learningObjectives": [
+    "Understand the fundamentals of Relationships"
+  ],
+  "introduction": "",
+  "whyItExists": "",
+  "whyDevelopersUseIt": "",
+  "realWorldUsage": "",
+  "sections": [],
+  "codeExamples": [],
+  "tables": [],
+  "callouts": [],
+  "bestPractices": [],
+  "commonMistakes": [],
+  "performanceConsiderations": "",
+  "securityConsiderations": "",
+  "interviewQuestions": [],
+  "quiz": [],
+  "summary": "",
+  "resources": []
+}
